@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>The Tapper's Apprentice</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container">
+    <!-- Background layer -->
+    <div id="background-layer"></div>
+
+    <!-- Character sprites layer — pre-loaded images -->
+    <div id="character-layer">
+      <img id="char-nkechi" src="images/nkechi.png" alt="" style="display:none; position:absolute; bottom:180px; left:50%; transform:translateX(-50%); max-height:65vh; max-width:30vw; object-fit:contain; filter:drop-shadow(0 8px 20px rgba(0,0,0,0.55)); z-index:10;">
+      <img id="char-papa-obiora" src="images/papa-obiora.png" alt="" style="display:none; position:absolute; bottom:180px; left:2%; max-height:65vh; max-width:30vw; object-fit:contain; filter:drop-shadow(0 8px 20px rgba(0,0,0,0.55)); z-index:10;">
+      <img id="char-emeka" src="images/emeka.png" alt="" style="display:none; position:absolute; bottom:180px; right:2%; max-height:65vh; max-width:30vw; object-fit:contain; filter:drop-shadow(0 8px 20px rgba(0,0,0,0.55)); z-index:10;">
+      <img id="char-ngozi" src="images/ngozi.png" alt="" style="display:none; position:absolute; bottom:180px; right:2%; max-height:65vh; max-width:30vw; object-fit:contain; filter:drop-shadow(0 8px 20px rgba(0,0,0,0.55)); z-index:10;">
+    </div>
+
+    <!-- UI layer -->
+    <div id="ui-layer">
+      <!-- Name tag -->
+      <div id="name-box" class="hidden">
+        <span id="speaker-name"></span>
+      </div>
+
+      <!-- Dialogue box -->
+      <div id="dialogue-box" class="hidden">
+        <div id="dialogue-text"></div>
+        <div id="continue-indicator">▼</div>
+        <div id="continue-hint">Click or press Space to continue</div>
+      </div>
+
+      <!-- Choices panel -->
+      <div id="choices-panel" class="hidden"></div>
+    </div>
+
+    <!-- Title screen -->
+    <div id="title-screen">
+      <div class="title-content">
+        <h1>The Tapper's Apprentice</h1>
+        <p>A visual novel</p>
+        <button id="start-btn">Begin</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/engine.js"></script>
+</body>
+</html>
